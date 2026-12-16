@@ -130,7 +130,7 @@ footer {
 }
 
 /* Responsividade */
-@media (max-width: 600px) {
+@media (max-width: 768px) {
     header {
         padding: 20px;
     }
@@ -152,3 +152,22 @@ footer {
         padding: 20px;
     }
 }
+a {
+    display: flex;
+    color: rgb(255, 255, 255);
+   margin: 10px;
+   flex-wrap:  wrap-reverse;
+   gap: 25px;
+   padding: 10px;
+    background: #263445;
+    width: 100px;
+    border-radius: 10px;
+align-items: center;
+justify-content: center;
+
+}
+
+
+@media (min-width: 1024px){ ss
+    grid-template-columns: repeat(3, 1fr);
+ }
